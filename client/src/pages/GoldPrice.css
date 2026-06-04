@@ -1,0 +1,116 @@
+.gold-page{
+  width:100%;
+  min-height:100vh;
+  background:#020617;
+  color:white;
+}
+
+/* HERO */
+
+.gold-hero{
+  width:100%;
+  height:45vh;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.8)),
+  url('https://images.unsplash.com/photo-1610375461246-83df859d849d');
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.gold-overlay{
+  text-align:center;
+}
+
+.gold-overlay h1{
+  font-size:70px;
+  color:#ffd700;
+  margin-bottom:15px;
+}
+
+.gold-overlay p{
+  font-size:22px;
+  color:#d1d5db;
+}
+
+/* CONTAINER */
+
+.gold-container{
+  padding:60px;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(300px,1fr));
+
+  gap:35px;
+}
+
+/* CARD */
+
+.gold-card{
+  background:#111827;
+
+  border-radius:30px;
+
+  padding:40px;
+
+  text-align:center;
+
+  transition:0.4s;
+
+  border:2px solid #ffd70033;
+
+  box-shadow:
+  0 0 30px rgba(255,215,0,0.1);
+}
+
+.gold-card:hover{
+  transform:translateY(-10px);
+
+  box-shadow:
+  0 0 40px rgba(255,215,0,0.3);
+}
+
+.gold-icon{
+  font-size:55px;
+  margin-bottom:20px;
+}
+
+.gold-card h2{
+  font-size:32px;
+  margin-bottom:20px;
+}
+
+.gold-card h1{
+  color:#ffd700;
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+.gold-card span{
+  color:#9ca3af;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .gold-overlay h1{
+    font-size:42px;
+  }
+
+  .gold-overlay p{
+    font-size:18px;
+  }
+
+  .gold-container{
+    padding:25px;
+  }
+
+}

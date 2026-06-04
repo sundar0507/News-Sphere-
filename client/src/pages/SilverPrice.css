@@ -1,0 +1,116 @@
+.silver-page{
+  width:100%;
+  min-height:100vh;
+  background:#020617;
+  color:white;
+}
+
+/* HERO */
+
+.silver-hero{
+  width:100%;
+  height:45vh;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.8)),
+  url('https://images.indianexpress.com/2025/12/Silver-Today-Rate-in-October-2025_20251202044539.jpg?w=1200');
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.silver-overlay{
+  text-align:center;
+}
+
+.silver-overlay h1{
+  font-size:70px;
+  color:#d1d5db;
+  margin-bottom:15px;
+}
+
+.silver-overlay p{
+  font-size:22px;
+  color:#cbd5e1;
+}
+
+/* CONTAINER */
+
+.silver-container{
+  padding:60px;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(300px,1fr));
+
+  gap:35px;
+}
+
+/* CARD */
+
+.silver-card{
+  background:#111827;
+
+  border-radius:30px;
+
+  padding:40px;
+
+  text-align:center;
+
+  transition:0.4s;
+
+  border:2px solid #cbd5e133;
+
+  box-shadow:
+  0 0 30px rgba(255,255,255,0.08);
+}
+
+.silver-card:hover{
+  transform:translateY(-10px);
+
+  box-shadow:
+  0 0 40px rgba(255,255,255,0.2);
+}
+
+.silver-icon{
+  font-size:55px;
+  margin-bottom:20px;
+}
+
+.silver-card h2{
+  font-size:32px;
+  margin-bottom:20px;
+}
+
+.silver-card h1{
+  color:#e5e7eb;
+  font-size:42px;
+  margin-bottom:15px;
+}
+
+.silver-card span{
+  color:#9ca3af;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .silver-overlay h1{
+    font-size:42px;
+  }
+
+  .silver-overlay p{
+    font-size:18px;
+  }
+
+  .silver-container{
+    padding:25px;
+  }
+
+}

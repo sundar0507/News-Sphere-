@@ -1,0 +1,68 @@
+.home-btn{
+  position:fixed;
+
+  top:25px;
+  right:25px;
+
+  z-index:9999;
+
+  display:flex;
+  align-items:center;
+  gap:12px;
+
+  padding:14px 28px;
+
+  background:
+  linear-gradient(135deg,#ff0000,#ff4d4d);
+
+  color:white;
+
+  text-decoration:none;
+
+  border-radius:50px;
+
+  font-size:18px;
+  font-weight:bold;
+
+  box-shadow:
+  0 0 20px rgba(255,0,0,0.4);
+
+  transition:0.4s;
+}
+
+/* ICON */
+
+.home-btn svg{
+  font-size:22px;
+}
+
+/* HOVER */
+
+.home-btn:hover{
+
+  transform:
+  translateY(-5px)
+  scale(1.05);
+
+  box-shadow:
+  0 0 30px rgba(255,0,0,0.7);
+
+  background:
+  linear-gradient(135deg,#ff3333,#ff0000);
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+  .home-btn{
+
+    top:15px;
+    right:15px;
+
+    padding:12px 22px;
+
+    font-size:16px;
+  }
+
+}

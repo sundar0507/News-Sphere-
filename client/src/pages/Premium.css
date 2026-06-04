@@ -1,0 +1,145 @@
+.premium-page{
+  width:100%;
+  min-height:100vh;
+
+  background:#050816;
+
+  color:white;
+
+  padding:50px 40px;
+}
+
+/* HEADER */
+
+.premium-header{
+  text-align:center;
+
+  margin-bottom:70px;
+}
+
+.premium-header h1{
+  font-size:65px;
+
+  margin-bottom:20px;
+}
+
+.premium-header p{
+  font-size:24px;
+
+  color:#d1d5db;
+}
+
+/* GRID */
+
+.premium-grid{
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(320px,1fr));
+
+  gap:35px;
+}
+
+/* CARD */
+
+.premium-card{
+  background:#111827;
+
+  border-radius:30px;
+
+  padding:40px;
+
+  text-align:center;
+
+  transition:0.4s;
+
+  box-shadow:
+  0 0 25px rgba(255,255,255,0.05);
+}
+
+.premium-card:hover{
+  transform:translateY(-10px);
+
+  box-shadow:
+  0 0 35px rgba(255,0,0,0.2);
+}
+
+/* TITLE */
+
+.premium-card h2{
+  font-size:38px;
+
+  margin-bottom:35px;
+}
+
+/* PRICE */
+
+.price-box{
+  margin-bottom:25px;
+}
+
+.price-box h3{
+  color:#9ca3af;
+
+  margin-bottom:10px;
+}
+
+.price-box span{
+  font-size:42px;
+
+  color:#ff4d4d;
+
+  font-weight:bold;
+}
+
+/* FEATURES */
+
+.premium-card ul{
+  list-style:none;
+
+  margin:35px 0;
+}
+
+.premium-card li{
+  margin-bottom:18px;
+
+  font-size:18px;
+
+  color:#d1d5db;
+}
+
+/* BUTTON */
+
+.premium-card button{
+  padding:16px 35px;
+
+  border:none;
+
+  background:red;
+
+  color:white;
+
+  border-radius:35px;
+
+  font-size:18px;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.premium-card button:hover{
+  background:#ff3b3b;
+
+  transform:scale(1.05);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  .premium-header h1{
+    font-size:42px;
+  }
+
+}

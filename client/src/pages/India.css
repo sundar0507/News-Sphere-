@@ -1,0 +1,88 @@
+.india-page{
+  width:100%;
+  min-height:100vh;
+  background:#050816;
+  color:white;
+  padding:40px;
+}
+
+/* HEADER */
+
+.india-header{
+  text-align:center;
+  margin-bottom:60px;
+}
+
+.india-header h1{
+  font-size:60px;
+  margin-bottom:15px;
+}
+
+.india-header p{
+  font-size:20px;
+  color:#c5c5c5;
+}
+
+/* GRID */
+
+.india-grid{
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(350px,1fr));
+
+  gap:35px;
+}
+
+/* CARD */
+
+.india-card{
+  background:#111827;
+
+  border-radius:25px;
+
+  overflow:hidden;
+
+  transition:0.4s;
+
+  box-shadow:
+  0 0 20px rgba(255,255,255,0.05);
+}
+
+.india-card:hover{
+  transform:translateY(-10px);
+
+  box-shadow:
+  0 0 30px rgba(255,0,0,0.2);
+}
+
+/* IMAGE */
+
+.india-card img{
+  display:none;
+}
+/* CONTENT */
+
+.india-content{
+  padding:25px;
+}
+
+.india-content h2{
+  font-size:28px;
+  margin-bottom:15px;
+}
+
+.india-content p{
+  color:#d1d5db;
+  line-height:1.6;
+  margin-bottom:25px;
+}
+
+/* VIDEO */
+
+.india-content iframe{
+  width:100%;
+  height:220px;
+  border:none;
+  border-radius:15px;
+}

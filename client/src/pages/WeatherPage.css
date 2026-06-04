@@ -1,0 +1,144 @@
+.weather-page{
+  width:100%;
+  min-height:100vh;
+
+  background:#1836c000;
+
+  color:rgba(254, 254, 252, 0.503);
+}
+
+/* HERO */
+
+.weather-hero{
+  width:100%;
+  height:50vh;
+
+  background:
+  linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.7)),
+  url('https://media.assettype.com/freepressjournal/2025-04-16/4y96bm2y/GYFfN1PWIAAZ7V4.avif?width=1200');
+
+  background-size:cover;
+  background-position:center;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* OVERLAY */
+
+.weather-overlay{
+  text-align:center;
+}
+
+.weather-overlay h1{
+  font-size:70px;
+  margin-bottom:20px;
+}
+
+.weather-overlay p{
+  font-size:24px;
+  color:#c3ccdb73;
+}
+
+/* WIDGET */
+
+.weather-widget-container{
+  padding:50px 40px;
+}
+
+/* CARDS */
+
+.weather-cards{
+  width:100%;
+
+  padding:0 40px 60px;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(250px,1fr));
+
+  gap:30px;
+}
+
+/* CARD */
+
+.weather-card{
+  background:#111827;
+
+  padding:35px;
+
+  border-radius:25px;
+
+  text-align:center;
+
+  transition:0.4s;
+
+  box-shadow:
+  0 0 25px rgba(26, 25, 25, 0);
+}
+
+.weather-card:hover{
+  transform:translateY(-10px);
+
+  box-shadow:
+  0 0 30px rgba(115, 155, 175, 0.168);
+}
+
+.weather-card h2{
+  margin-bottom:15px;
+  font-size:30px;
+}
+
+.weather-card p{
+  font-size:21px;
+  color:#7e5acc;
+}
+
+/* NAV BUTTON */
+
+.weather-nav-btn{
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+  background:#0b0c0f00;
+
+  padding:10px 18px;
+
+  border-radius:30px;
+
+  color:rgb(219, 149, 28);
+
+  text-decoration:none;
+
+  transition:0.3s;
+}
+
+.weather-nav-btn:hover{
+  background:#f1f2ed;
+
+  transform:translateY(-3px);
+}
+
+.weather-nav-btn svg{
+  font-size:22px;
+}
+
+/* WEATHER FRAME */
+
+.weather-frame{
+  width:100%;
+  height:500px;
+
+  border:none;
+
+  border-radius:25px;
+
+  overflow:hidden;
+
+  background:rgba(213, 220, 213, 0.552);
+}

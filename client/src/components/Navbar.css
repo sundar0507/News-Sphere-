@@ -1,0 +1,68 @@
+.menu-btn{
+  display:flex;
+
+  align-items:center;
+
+  margin-right:20px;
+}
+
+.menu-icon{
+  font-size:28px;
+
+  color:white;
+
+  cursor:pointer;
+
+  transition:0.3s;
+}
+
+.menu-icon:hover{
+  color:red;
+
+  transform:scale(1.1);
+}
+
+/* HOME BUTTON */
+
+.home-link{
+  display:flex;
+
+  align-items:center;
+
+  gap:10px;
+
+  background:
+  linear-gradient(45deg,#ff0000,#ff4d4d);
+
+  padding:12px 22px;
+
+  border-radius:35px;
+
+  color:white !important;
+
+  font-weight:bold;
+
+  transition:0.3s;
+
+  box-shadow:
+  0 0 20px rgba(255,0,0,0.3);
+}
+
+/* HOVER */
+
+.home-link:hover{
+
+  transform:translateY(-3px);
+
+  box-shadow:
+  0 0 30px rgba(255,0,0,0.5);
+
+  background:
+  linear-gradient(45deg,#ff4d4d,#ff0000);
+}
+
+/* ICON */
+
+.home-icon{
+  font-size:18px;
+}
